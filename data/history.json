@@ -258,9 +258,9 @@
    },
    {
     "date": "2026-12-02",
-    "price": 9.07,
-    "yield_annual": 3.42,
-    "yield_ttm": 5.09
+    "price": 9.1,
+    "yield_annual": 3.41,
+    "yield_ttm": 5.07
    }
   ],
   "000001": [
@@ -482,9 +482,9 @@
    },
    {
     "date": "2026-12-02",
-    "price": 12.07,
-    "yield_annual": 4.94,
-    "yield_ttm": 5.05
+    "price": 12.11,
+    "yield_annual": 4.92,
+    "yield_ttm": 5.03
    }
   ],
   "600010": [
@@ -706,7 +706,7 @@
    },
    {
     "date": "2026-12-02",
-    "price": 1.95,
+    "price": 1.96,
     "yield_annual": 0.1,
     "yield_ttm": null
    }
@@ -930,7 +930,7 @@
    },
    {
     "date": "2026-12-02",
-    "price": 12.28,
+    "price": 12.26,
     "yield_annual": 2.85,
     "yield_ttm": 2.85
    }
@@ -1154,7 +1154,7 @@
    },
    {
     "date": "2026-12-02",
-    "price": 8.88,
+    "price": 8.87,
     "yield_annual": 3.66,
     "yield_ttm": 3.66
    }
@@ -1378,7 +1378,7 @@
    },
    {
     "date": "2026-12-02",
-    "price": 7.68,
+    "price": 7.67,
     "yield_annual": 3.25,
     "yield_ttm": 4.94
    }
@@ -1602,9 +1602,9 @@
    },
    {
     "date": "2026-12-02",
-    "price": 12.24,
-    "yield_annual": 3.18,
-    "yield_ttm": 3.18
+    "price": 12.28,
+    "yield_annual": 3.17,
+    "yield_ttm": 3.17
    }
   ],
   "601988": [
@@ -2050,7 +2050,7 @@
    },
    {
     "date": "2026-12-02",
-    "price": 30.93,
+    "price": 30.94,
     "yield_annual": 3.23,
     "yield_ttm": 3.23
    }
@@ -2274,8 +2274,8 @@
    },
    {
     "date": "2026-12-02",
-    "price": 9.82,
-    "yield_annual": 1.83,
+    "price": 9.79,
+    "yield_annual": 1.84,
     "yield_ttm": 2.04
    }
   ],
@@ -2498,9 +2498,9 @@
    },
    {
     "date": "2026-12-02",
-    "price": 11.62,
-    "yield_annual": 1.76,
-    "yield_ttm": 1.76
+    "price": 11.6,
+    "yield_annual": 1.77,
+    "yield_ttm": 1.77
    }
   ],
   "600028": [
@@ -2722,7 +2722,7 @@
    },
    {
     "date": "2026-12-02",
-    "price": 5.82,
+    "price": 5.81,
     "yield_annual": 3.44,
     "yield_ttm": 3.73
    }
@@ -2946,7 +2946,7 @@
    },
    {
     "date": "2026-12-02",
-    "price": 30.87,
+    "price": 30.85,
     "yield_annual": 3.71,
     "yield_ttm": 4.19
    }
@@ -3158,7 +3158,7 @@
    },
    {
     "date": "2026-12-02",
-    "price": 73.93,
+    "price": 73.85,
     "yield_annual": 0.48,
     "yield_ttm": 0.48
    }
