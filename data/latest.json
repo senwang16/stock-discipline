@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-03T09:23:43",
+ "ts": "2026-12-03T13:10:21",
  "quote_date": "2026-12-03",
  "settings": {
   "position_cap": 0.2,
@@ -16,7 +16,7 @@
    "role": "核心收息底仓",
    "price": 9.08,
    "change_pct": -0.22,
-   "quote_time": "20261203161456",
+   "quote_time": "20261203161500",
    "div_year": "2025",
    "div_annual": 0.3103,
    "div_ttm": 0.4614,
