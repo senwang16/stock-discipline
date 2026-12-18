@@ -1,6 +1,6 @@
 {
- "ts": "2026-12-17T17:07:57",
- "quote_date": "2026-12-17",
+ "ts": "2026-12-18T14:20:52",
+ "quote_date": "2026-12-18",
  "settings": {
   "position_cap": 0.2,
   "cash": null,
@@ -14,14 +14,14 @@
    "category": "银行",
    "held": true,
    "role": "核心收息底仓",
-   "price": 8.69,
-   "change_pct": -0.91,
-   "quote_time": "20261217161455",
+   "price": 8.73,
+   "change_pct": 0.46,
+   "quote_time": "20261218161453",
    "div_year": "2025",
    "div_annual": 0.3103,
    "div_ttm": 0.32,
-   "yield_annual": 3.57,
-   "yield_ttm": 3.68,
+   "yield_annual": 3.55,
+   "yield_ttm": 3.67,
    "triggers": [
     {
      "kind": "buy",
@@ -45,7 +45,7 @@
      "threshold": "<3.00%",
      "action": "估值偏高，评估是否部分止盈",
      "active": false,
-     "trigger_price": 10.34
+     "trigger_price": 10.33
     }
    ],
    "next_trigger": {
@@ -61,14 +61,14 @@
    "category": "银行",
    "held": true,
    "role": "打新门票+吃息",
-   "price": 11.78,
-   "change_pct": -0.59,
-   "quote_time": "20261217161500",
+   "price": 11.7,
+   "change_pct": -0.68,
+   "quote_time": "20261218161500",
    "div_year": "2025",
    "div_annual": 0.596,
    "div_ttm": 0.609,
-   "yield_annual": 5.06,
-   "yield_ttm": 5.17,
+   "yield_annual": 5.09,
+   "yield_ttm": 5.21,
    "triggers": [
     {
      "kind": "buy",
@@ -76,7 +76,7 @@
      "threshold": "≥5.50%",
      "action": "评估是否加仓打新底仓",
      "active": false,
-     "trigger_price": 10.84
+     "trigger_price": 10.83
     },
     {
      "kind": "buy",
@@ -100,12 +100,12 @@
      "threshold": "<4.00%",
      "action": "收息性价比下降",
      "active": false,
-     "trigger_price": 14.9
+     "trigger_price": 14.89
     }
    ],
    "next_trigger": {
     "target_yield": 0.055,
-    "price": 10.84
+    "price": 10.83
    },
    "note": null,
    "div_note": null
@@ -116,9 +116,9 @@
    "category": "周期",
    "held": true,
    "role": "周期弹性仓，必须止盈",
-   "price": 1.86,
-   "change_pct": 0.0,
-   "quote_time": "20261217161442",
+   "price": 1.85,
+   "change_pct": -0.54,
+   "quote_time": "20261218161457",
    "div_year": "2024",
    "div_annual": 0.002,
    "div_ttm": 0.0,
@@ -168,14 +168,14 @@
    "category": "汽车",
    "held": true,
    "role": "困境反转试验仓，按网格补",
-   "price": 12.05,
-   "change_pct": -2.59,
-   "quote_time": "20261217161441",
+   "price": 11.77,
+   "change_pct": -2.32,
+   "quote_time": "20261218161436",
    "div_year": "2025",
    "div_annual": 0.35,
    "div_ttm": 0.35,
-   "yield_annual": 2.9,
-   "yield_ttm": 2.9,
+   "yield_annual": 2.97,
+   "yield_ttm": 2.97,
    "triggers": [
     {
      "kind": "buy",
@@ -220,9 +220,9 @@
    "category": "新能源车",
    "held": false,
    "role": "成长观察，非收息；仅价格网格",
-   "price": 74.59,
-   "change_pct": -0.43,
-   "quote_time": "20261217161454",
+   "price": 74.45,
+   "change_pct": -0.19,
+   "quote_time": "20261218161454",
    "div_year": "2025",
    "div_annual": 0.358,
    "div_ttm": 0.358,
@@ -264,14 +264,14 @@
    "category": "银行",
    "held": false,
    "role": "",
-   "price": 8.46,
-   "change_pct": -0.7,
-   "quote_time": "20261217161457",
+   "price": 8.61,
+   "change_pct": 1.77,
+   "quote_time": "20261218161452",
    "div_year": "2025",
    "div_annual": 0.3247,
    "div_ttm": 0.4927,
-   "yield_annual": 3.84,
-   "yield_ttm": 5.82,
+   "yield_annual": 3.77,
+   "yield_ttm": 5.72,
    "triggers": [
     {
      "kind": "buy",
@@ -279,7 +279,7 @@
      "threshold": "≥4.50%",
      "action": "进入观察区",
      "active": false,
-     "trigger_price": 7.22
+     "trigger_price": 7.21
     },
     {
      "kind": "buy",
@@ -287,12 +287,12 @@
      "threshold": "≥5.00%",
      "action": "重点买入区",
      "active": false,
-     "trigger_price": 6.5
+     "trigger_price": 6.49
     }
    ],
    "next_trigger": {
     "target_yield": 0.045,
-    "price": 7.22
+    "price": 7.21
    },
    "note": null,
    "div_note": "两口径差异大（除息节奏错位），触发判断以年度口径为准"
@@ -303,14 +303,14 @@
    "category": "银行",
    "held": false,
    "role": "",
-   "price": 7.32,
-   "change_pct": -0.27,
-   "quote_time": "20261217161444",
+   "price": 7.38,
+   "change_pct": 0.82,
+   "quote_time": "20261218161443",
    "div_year": "2025",
    "div_annual": 0.2495,
    "div_ttm": 0.2597,
-   "yield_annual": 3.41,
-   "yield_ttm": 3.55,
+   "yield_annual": 3.38,
+   "yield_ttm": 3.52,
    "triggers": [
     {
      "kind": "buy",
@@ -334,14 +334,14 @@
    "category": "银行",
    "held": false,
    "role": "",
-   "price": 11.42,
-   "change_pct": -0.78,
-   "quote_time": "20261217161456",
+   "price": 11.55,
+   "change_pct": 1.14,
+   "quote_time": "20261218161457",
    "div_year": "2025",
    "div_annual": 0.3887,
    "div_ttm": 0.4039,
-   "yield_annual": 3.4,
-   "yield_ttm": 3.54,
+   "yield_annual": 3.37,
+   "yield_ttm": 3.5,
    "triggers": [
     {
      "kind": "buy",
@@ -349,12 +349,12 @@
      "threshold": "≥5.00%",
      "action": "纳入银行股比价",
      "active": false,
-     "trigger_price": 7.77
+     "trigger_price": 7.78
     }
    ],
    "next_trigger": {
     "target_yield": 0.05,
-    "price": 7.77
+    "price": 7.78
    },
    "note": null,
    "div_note": null
@@ -365,14 +365,14 @@
    "category": "银行",
    "held": false,
    "role": "",
-   "price": 6.76,
-   "change_pct": -0.88,
-   "quote_time": "20261217161433",
+   "price": 6.84,
+   "change_pct": 1.18,
+   "quote_time": "20261218161458",
    "div_year": "2025",
    "div_annual": 0.2263,
    "div_ttm": 0.2359,
-   "yield_annual": 3.35,
-   "yield_ttm": 3.49,
+   "yield_annual": 3.31,
+   "yield_ttm": 3.45,
    "triggers": [
     {
      "kind": "buy",
@@ -396,9 +396,9 @@
    "category": "电力",
    "held": false,
    "role": "",
-   "price": 30.37,
-   "change_pct": -0.98,
-   "quote_time": "20261217161448",
+   "price": 30.44,
+   "change_pct": 0.23,
+   "quote_time": "20261218161443",
    "div_year": "2025",
    "div_annual": 1.0,
    "div_ttm": 1.0,
@@ -411,7 +411,7 @@
      "threshold": "≥4.00%",
      "action": "进入观察区",
      "active": false,
-     "trigger_price": 24.98
+     "trigger_price": 25.04
     },
     {
      "kind": "buy",
@@ -419,12 +419,12 @@
      "threshold": "≥4.50%",
      "action": "重点买入区",
      "active": false,
-     "trigger_price": 22.2
+     "trigger_price": 22.26
     }
    ],
    "next_trigger": {
     "target_yield": 0.04,
-    "price": 24.98
+    "price": 25.04
    },
    "note": null,
    "div_note": null
@@ -435,14 +435,14 @@
    "category": "电力",
    "held": false,
    "role": "",
-   "price": 9.7,
-   "change_pct": -0.51,
-   "quote_time": "20261217161500",
+   "price": 9.62,
+   "change_pct": -0.82,
+   "quote_time": "20261218161456",
    "div_year": "2025",
    "div_annual": 0.18,
    "div_ttm": 0.2,
-   "yield_annual": 1.86,
-   "yield_ttm": 2.06,
+   "yield_annual": 1.87,
+   "yield_ttm": 2.08,
    "triggers": [
     {
      "kind": "buy",
@@ -450,7 +450,7 @@
      "threshold": "≥3.00%",
      "action": "进入观察区",
      "active": false,
-     "trigger_price": 6.01
+     "trigger_price": 6.0
     },
     {
      "kind": "buy",
@@ -458,12 +458,12 @@
      "threshold": "≥3.50%",
      "action": "重点买入区",
      "active": false,
-     "trigger_price": 5.15
+     "trigger_price": 5.14
     }
    ],
    "next_trigger": {
     "target_yield": 0.03,
-    "price": 6.01
+    "price": 6.0
    },
    "note": null,
    "div_note": null
@@ -475,8 +475,8 @@
    "held": false,
    "role": "",
    "price": 11.57,
-   "change_pct": -1.2,
-   "quote_time": "20261217161449",
+   "change_pct": 0.0,
+   "quote_time": "20261218161444",
    "div_year": "2025",
    "div_annual": 0.205,
    "div_ttm": 0.205,
@@ -505,14 +505,14 @@
    "category": "能源",
    "held": false,
    "role": "",
-   "price": 5.6,
-   "change_pct": -0.71,
-   "quote_time": "20261217161458",
+   "price": 5.67,
+   "change_pct": 1.25,
+   "quote_time": "20261218161453",
    "div_year": "2025",
    "div_annual": 0.2,
    "div_ttm": 0.217,
-   "yield_annual": 3.57,
-   "yield_ttm": 3.88,
+   "yield_annual": 3.53,
+   "yield_ttm": 3.83,
    "triggers": [
     {
      "kind": "buy",
@@ -528,7 +528,7 @@
      "threshold": "≥5.50%",
      "action": "重点买入区",
      "active": false,
-     "trigger_price": 3.63
+     "trigger_price": 3.64
     }
    ],
    "next_trigger": {
@@ -545,8 +545,8 @@
    "held": false,
    "role": "",
    "price": 29.79,
-   "change_pct": 1.19,
-   "quote_time": "20261217161444",
+   "change_pct": 0.0,
+   "quote_time": "20261218161451",
    "div_year": "2025",
    "div_annual": 1.1449,
    "div_ttm": 1.292,
@@ -578,5 +578,5 @@
    "div_note": null
   }
  ],
- "history_days": 48
+ "history_days": 49
 }
