@@ -48,7 +48,8 @@
   "2026-12-15",
   "2026-12-16",
   "2026-12-17",
-  "2026-12-18"
+  "2026-12-18",
+  "2026-12-21"
  ],
  "series": {
   "601398": [
@@ -345,6 +346,12 @@
     "price": 8.73,
     "yield_annual": 3.55,
     "yield_ttm": 3.67
+   },
+   {
+    "date": "2026-12-21",
+    "price": 8.62,
+    "yield_annual": 3.6,
+    "yield_ttm": 3.71
    }
   ],
   "000001": [
@@ -641,6 +648,12 @@
     "price": 11.7,
     "yield_annual": 5.09,
     "yield_ttm": 5.21
+   },
+   {
+    "date": "2026-12-21",
+    "price": 11.77,
+    "yield_annual": 5.06,
+    "yield_ttm": 5.17
    }
   ],
   "600010": [
@@ -934,6 +947,12 @@
    },
    {
     "date": "2026-12-18",
+    "price": 1.85,
+    "yield_annual": 0.11,
+    "yield_ttm": null
+   },
+   {
+    "date": "2026-12-21",
     "price": 1.85,
     "yield_annual": 0.11,
     "yield_ttm": null
@@ -1233,6 +1252,12 @@
     "price": 11.77,
     "yield_annual": 2.97,
     "yield_ttm": 2.97
+   },
+   {
+    "date": "2026-12-21",
+    "price": 12.18,
+    "yield_annual": 2.87,
+    "yield_ttm": 2.87
    }
   ],
   "601328": [
@@ -1529,6 +1554,12 @@
     "price": 8.61,
     "yield_annual": 3.77,
     "yield_ttm": 5.72
+   },
+   {
+    "date": "2026-12-21",
+    "price": 8.52,
+    "yield_annual": 3.81,
+    "yield_ttm": 5.78
    }
   ],
   "601288": [
@@ -1825,6 +1856,12 @@
     "price": 7.38,
     "yield_annual": 3.38,
     "yield_ttm": 3.52
+   },
+   {
+    "date": "2026-12-21",
+    "price": 7.29,
+    "yield_annual": 3.42,
+    "yield_ttm": 3.56
    }
   ],
   "601939": [
@@ -2121,6 +2158,12 @@
     "price": 11.55,
     "yield_annual": 3.37,
     "yield_ttm": 3.5
+   },
+   {
+    "date": "2026-12-21",
+    "price": 11.41,
+    "yield_annual": 3.41,
+    "yield_ttm": 3.54
    }
   ],
   "601988": [
@@ -2417,6 +2460,12 @@
     "price": 6.84,
     "yield_annual": 3.31,
     "yield_ttm": 3.45
+   },
+   {
+    "date": "2026-12-21",
+    "price": 6.75,
+    "yield_annual": 3.35,
+    "yield_ttm": 3.49
    }
   ],
   "600900": [
@@ -2713,6 +2762,12 @@
     "price": 30.44,
     "yield_annual": 3.29,
     "yield_ttm": 3.29
+   },
+   {
+    "date": "2026-12-21",
+    "price": 30.07,
+    "yield_annual": 3.33,
+    "yield_ttm": 3.33
    }
   ],
   "601985": [
@@ -3009,6 +3064,12 @@
     "price": 9.62,
     "yield_annual": 1.87,
     "yield_ttm": 2.08
+   },
+   {
+    "date": "2026-12-21",
+    "price": 9.42,
+    "yield_annual": 1.91,
+    "yield_ttm": 2.12
    }
   ],
   "600025": [
@@ -3305,6 +3366,12 @@
     "price": 11.57,
     "yield_annual": 1.77,
     "yield_ttm": 1.77
+   },
+   {
+    "date": "2026-12-21",
+    "price": 11.31,
+    "yield_annual": 1.81,
+    "yield_ttm": 1.81
    }
   ],
   "600028": [
@@ -3601,6 +3668,12 @@
     "price": 5.67,
     "yield_annual": 3.53,
     "yield_ttm": 3.83
+   },
+   {
+    "date": "2026-12-21",
+    "price": 5.74,
+    "yield_annual": 3.48,
+    "yield_ttm": 3.78
    }
   ],
   "600938": [
@@ -3897,6 +3970,12 @@
     "price": 29.79,
     "yield_annual": 3.84,
     "yield_ttm": 4.34
+   },
+   {
+    "date": "2026-12-21",
+    "price": 29.68,
+    "yield_annual": 3.86,
+    "yield_ttm": 4.35
    }
   ],
   "002594": [
@@ -4179,6 +4258,12 @@
    {
     "date": "2026-12-18",
     "price": 74.45,
+    "yield_annual": 0.48,
+    "yield_ttm": 0.48
+   },
+   {
+    "date": "2026-12-21",
+    "price": 75.18,
     "yield_annual": 0.48,
     "yield_ttm": 0.48
    }
