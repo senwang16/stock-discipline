@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-31T15:41:58",
+ "ts": "2026-12-31T18:30:02",
  "quote_date": "2026-12-31",
  "settings": {
   "position_cap": 0.2,
@@ -508,11 +508,11 @@
    "price": 5.98,
    "change_pct": -0.33,
    "quote_time": "20261231161445",
-   "div_year": null,
-   "div_annual": null,
-   "div_ttm": null,
-   "yield_annual": null,
-   "yield_ttm": null,
+   "div_year": "2025",
+   "div_annual": 0.2,
+   "div_ttm": 0.217,
+   "yield_annual": 3.34,
+   "yield_ttm": 3.63,
    "triggers": [
     {
      "kind": "buy",
@@ -520,7 +520,7 @@
      "threshold": "≥5.00%",
      "action": "进入观察区",
      "active": false,
-     "trigger_price": null
+     "trigger_price": 3.99
     },
     {
      "kind": "buy",
@@ -528,10 +528,13 @@
      "threshold": "≥5.50%",
      "action": "重点买入区",
      "active": false,
-     "trigger_price": null
+     "trigger_price": 3.63
     }
    ],
-   "next_trigger": null,
+   "next_trigger": {
+    "target_yield": 0.05,
+    "price": 3.99
+   },
    "note": null,
    "div_note": null
   },

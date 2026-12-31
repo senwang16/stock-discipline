@@ -4256,8 +4256,8 @@
    {
     "date": "2026-12-31",
     "price": 5.98,
-    "yield_annual": null,
-    "yield_ttm": null
+    "yield_annual": 3.34,
+    "yield_ttm": 3.63
    }
   ],
   "600938": [
