@@ -1,6 +1,6 @@
 {
- "ts": "2026-12-31T18:30:02",
- "quote_date": "2026-12-31",
+ "ts": "2027-01-01T16:01:07",
+ "quote_date": "2027-01-01",
  "settings": {
   "position_cap": 0.2,
   "cash": null,
@@ -578,5 +578,5 @@
    "div_note": null
   }
  ],
- "history_days": 58
+ "history_days": 59
 }
